@@ -1,0 +1,95 @@
+{
+  "accountId": "redacted",
+  "ordinaryUsageAllowed": true,
+  "rateLimitResetCredits": {
+    "availableCount": 3,
+    "credits": [
+      {
+        "description": "Thanks for using Codex! You've been granted one free rate limit reset.",
+        "expiresAt": 1789943769,
+        "grantedAt": 1787351769,
+        "id": "RateLimitResetCredit_redacted",
+        "resetType": "codexRateLimits",
+        "status": "available",
+        "title": "Full reset"
+      },
+      {
+        "description": "Thanks for using Codex! You've been granted one free rate limit reset.",
+        "expiresAt": 1791075481,
+        "grantedAt": 1788483481,
+        "id": "RateLimitResetCredit_redacted",
+        "resetType": "codexRateLimits",
+        "status": "available",
+        "title": "Full reset"
+      },
+      {
+        "description": "Thanks for using Codex! You've been granted one free rate limit reset.",
+        "expiresAt": 1791152778,
+        "grantedAt": 1788560778,
+        "id": "RateLimitResetCredit_redacted",
+        "resetType": "codexRateLimits",
+        "status": "available",
+        "title": "Full reset"
+      }
+    ]
+  },
+  "rateLimitUpsell": null,
+  "rateLimits": {
+    "credits": {
+      "balance": "0",
+      "hasCredits": false,
+      "unlimited": false
+    },
+    "individualLimit": null,
+    "limitId": "codex",
+    "limitName": null,
+    "normalModelSlug": null,
+    "planType": "plus",
+    "primary": {
+      "resetsAt": 1789476789,
+      "usedPercent": 17,
+      "windowDurationMins": 10080
+    },
+    "rateLimitReachedType": null,
+    "secondary": null,
+    "spendControlReached": false
+  },
+  "rateLimitsByLimitId": {
+    "base_model_inference": {
+      "credits": null,
+      "individualLimit": null,
+      "limitId": "base_model_inference",
+      "limitName": "gpt-reserve",
+      "normalModelSlug": "gpt-5.6-luna",
+      "planType": "plus",
+      "primary": {
+        "resetsAt": 1789728248,
+        "usedPercent": 0,
+        "windowDurationMins": 10080
+      },
+      "rateLimitReachedType": null,
+      "secondary": null,
+      "spendControlReached": null
+    },
+    "codex": {
+      "credits": {
+        "balance": "0",
+        "hasCredits": false,
+        "unlimited": false
+      },
+      "individualLimit": null,
+      "limitId": "codex",
+      "limitName": null,
+      "normalModelSlug": null,
+      "planType": "plus",
+      "primary": {
+        "resetsAt": 1789476789,
+        "usedPercent": 17,
+        "windowDurationMins": 10080
+      },
+      "rateLimitReachedType": null,
+      "secondary": null,
+      "spendControlReached": false
+    }
+  }
+}

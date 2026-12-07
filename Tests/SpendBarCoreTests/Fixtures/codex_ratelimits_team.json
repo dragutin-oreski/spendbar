@@ -1,0 +1,87 @@
+{
+  "accountId": "redacted",
+  "ordinaryUsageAllowed": true,
+  "rateLimitResetCredits": {
+    "availableCount": 3,
+    "credits": [
+      {
+        "description": "Thanks for using Codex! You've been granted one free rate limit reset.",
+        "expiresAt": 1789949494,
+        "grantedAt": 1787357494,
+        "id": "RateLimitResetCredit_redacted",
+        "resetType": "codexRateLimits",
+        "status": "available",
+        "title": "Full reset (Weekly + 5 hr)"
+      },
+      {
+        "description": "Thanks for using Codex! You've been granted one free rate limit reset.",
+        "expiresAt": 1791080918,
+        "grantedAt": 1788488918,
+        "id": "RateLimitResetCredit_redacted",
+        "resetType": "codexRateLimits",
+        "status": "available",
+        "title": "Full reset (Weekly + 5 hr)"
+      },
+      {
+        "description": "Thanks for using Codex! You've been granted one free rate limit reset.",
+        "expiresAt": 1791152647,
+        "grantedAt": 1788560647,
+        "id": "RateLimitResetCredit_redacted",
+        "resetType": "codexRateLimits",
+        "status": "available",
+        "title": "Full reset (Weekly + 5 hr)"
+      }
+    ]
+  },
+  "rateLimitUpsell": null,
+  "rateLimits": {
+    "credits": {
+      "balance": null,
+      "hasCredits": false,
+      "unlimited": false
+    },
+    "individualLimit": null,
+    "limitId": "codex",
+    "limitName": null,
+    "normalModelSlug": null,
+    "planType": "team",
+    "primary": {
+      "resetsAt": 1789132573,
+      "usedPercent": 20,
+      "windowDurationMins": 300
+    },
+    "rateLimitReachedType": null,
+    "secondary": {
+      "resetsAt": 1789456136,
+      "usedPercent": 64,
+      "windowDurationMins": 10080
+    },
+    "spendControlReached": false
+  },
+  "rateLimitsByLimitId": {
+    "codex": {
+      "credits": {
+        "balance": null,
+        "hasCredits": false,
+        "unlimited": false
+      },
+      "individualLimit": null,
+      "limitId": "codex",
+      "limitName": null,
+      "normalModelSlug": null,
+      "planType": "team",
+      "primary": {
+        "resetsAt": 1789132573,
+        "usedPercent": 20,
+        "windowDurationMins": 300
+      },
+      "rateLimitReachedType": null,
+      "secondary": {
+        "resetsAt": 1789456136,
+        "usedPercent": 64,
+        "windowDurationMins": 10080
+      },
+      "spendControlReached": false
+    }
+  }
+}

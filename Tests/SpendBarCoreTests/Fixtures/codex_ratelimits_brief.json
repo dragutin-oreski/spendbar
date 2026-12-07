@@ -1,0 +1,8 @@
+{
+  "rateLimits": {
+    "primary":   { "usedPercent": 25, "windowDurationMins": 300,   "resetsAt": 1779459394 },
+    "secondary": { "usedPercent": 18, "windowDurationMins": 10080, "resetsAt": 1779826837 }
+  },
+  "credits": { "balance": 766.76, "hasCredits": true, "unlimited": false },
+  "planType": "prolite"
+}

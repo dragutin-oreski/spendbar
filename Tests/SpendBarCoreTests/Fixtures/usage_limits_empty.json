@@ -1,0 +1,5 @@
+{
+  "limits": [],
+  "five_hour": { "utilization": 12.0, "resets_at": "2026-07-04T09:00:00.000001+00:00" },
+  "seven_day": { "utilization": 34.0, "resets_at": "2026-07-08T09:00:00+00:00" }
+}
